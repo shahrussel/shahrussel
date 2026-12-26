@@ -4,7 +4,7 @@ I'm a Data Analyst in **Dublin, Ireland** with an **MSc in Data Analytics** (CCT
 
 I like working on real, slightly messy public datasets—cleaning them properly, checking my assumptions, and building things people can actually inspect (SQL models, dashboards, and explainable ML pipelines).
 
-**Connect:** [LinkedIn](https://linkedin.com/in/russelshah) · [Email](mailto:Russel.shah@outlook.com)
+**Connect:** [LinkedIn](https://linkedin.com/in/russelshah) ·
 
 ---
 
