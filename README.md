@@ -11,7 +11,7 @@ I like working on real, slightly messy public datasets—cleaning them properly,
 ### Projects
 
 - **[Facial Deepfake Detection (MSc Capstone)](https://github.com/shahrussel/Facial-Deepfake-Detection-MSc-Data-Analytics-Capstone)** — CPU-only deepfake detection on FaceForensics++ c40. Refactored my original thesis to remove actor-ID leakage, check XGBoost probability calibration, and add a live Streamlit demo + real `ffmpeg` compression tests. *(Best actor-disjoint AUC: 0.686 with Logistic Regression — honest proof of concept.)*
-- **Dublin Property & Transit Value Engine** *(coming soon)* — Matched 259k Dublin property sales against Luas/Rail stops using SQL, XGBoost, SHAP, and FastAPI.
+- **[Dublin Property & Transit Value Engine](https://github.com/shahrussel/dublin-property-transit-ml)** — Matched 259k Dublin property sales against Luas/Rail stops using SQL, XGBoost, SHAP, and FastAPI.
 - **Irish Public Spend Anomaly Detection** *(coming soon)* — Screened 89k+ Irish eTenders notices (2013–2026) with Benford's Law and Isolation Forest.
 - **Retail Sales BI & Star Schema** *(coming soon)* — Cleaned 1.03M UCI Online Retail rows into a reconciled Power BI star schema.
 - **E-Commerce Data Quality Reconciliation** *(coming soon)* — 14 automated reconciliation checks across 99k+ Olist orders with an Excel audit pack.
