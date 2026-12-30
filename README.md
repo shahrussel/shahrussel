@@ -14,7 +14,7 @@ I like working on real, slightly messy public datasets—cleaning them properly,
 - **[Dublin Property & Transit Value Engine](https://github.com/shahrussel/dublin-property-transit-ml)** — Matched 259k Dublin property sales against Luas/Rail stops using SQL, XGBoost, SHAP, and FastAPI.
 - **[Irish Public Spend Anomaly Detection](https://github.com/shahrussel/irish-public-spend-anomaly-detection)** — Screened 89k+ Irish eTenders notices (2013–2026) with Benford's Law and Isolation Forest.
 - **[Retail Sales BI & Star Schema](https://github.com/shahrussel/retail-sales-bi-analytics)** — Cleaned 1.03M UCI Online Retail rows into a reconciled Power BI star schema.
-- **E-Commerce Data Quality Reconciliation** *(coming soon)* — 14 automated reconciliation checks across 99k+ Olist orders with an Excel audit pack.
+- **[E-Commerce Data Quality Reconciliation](https://github.com/shahrussel/ecommerce-data-quality-reconciliation)** — 14 automated reconciliation checks across 99k+ Olist orders with an Excel audit pack.
 - **Ireland Housing Affordability Analytics** *(coming soon)* — Live CSO API pipeline comparing Dublin rents against average and ICT earnings through 2026.
 
 ---
